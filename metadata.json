@@ -1,0 +1,6 @@
+{
+  "name": "LokaGudang",
+  "description": "Aplikasi manajemen gudang untuk pencatatan data keluar masuk barang, pemantauan stok, dan rekap mutasi barang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
